@@ -1,0 +1,55 @@
+POST 
+Content-Type: application/json
+
+{
+      "ID": 4,
+      "Title": "qualpa mia",
+      "Price": 530
+    }
+
+
+
+###
+
+GET http://localhost:4004/odata/v4/bookfair/Books
+Content-Type: application/json   
+
+
+
+###
+
+PUT http://localhost:4004/odata/v4/bookfair/Books
+Content-Type: application/json
+
+{
+      "ID": 4,
+      "Title": "the People",
+      "Price": 530
+    }
+
+
+
+
+###
+
+DELETE http://localhost:4004/odata/v4/bookfair/Books(4)
+Content-Type: application/json
+
+
+
+
+###
+
+PATCH http://localhost:4004/odata/v4/bookfair/Books(4)
+Content-Type: application/json
+
+{
+      "ID": 4,
+      "Title": "qualpa mia",
+      "Price": 530
+    }
+
+    
+
+
+

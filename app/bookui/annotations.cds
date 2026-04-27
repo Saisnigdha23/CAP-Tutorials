@@ -1,0 +1,1 @@
+using Bookfair as service from '../../srv/service';

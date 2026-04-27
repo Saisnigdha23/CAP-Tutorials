@@ -1,0 +1,35 @@
+<mvc:View controllerName="bookui.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page title="Books">
+
+        <Table items="{/Books}" mode="SingleSelect">
+            <columns>
+                <Column><Text text="ID"/></Column>
+                <Column><Text text="Title"/></Column>
+                <Column><Text text="Price"/></Column>
+            </columns>
+
+            <items>
+                <ColumnListItem>
+                    <cells>
+                        <Text text="{ID}"/>
+                        <Text text="{Title}"/>
+                        <Text text="{Price}"/>
+                    </cells>
+                </ColumnListItem>
+            </items>
+        </Table>
+
+
+        <Button text="Add Book" press="onAddBook" type="Emphasized"/>
+        <Button text="Update Book" press="onUpdateBook" type="Default"/>
+        <Button id="deleteUserButton"
+                                            icon="sap-icon://delete"
+                                            tooltip="{i18n>deleteButtonText}"
+                                            press=".onDelete"/>
+
+    </Page>
+
+</mvc:View>
